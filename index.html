@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en, fr, esp">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAVID OBALANA FAGADE : Offensive Security Engineer</title>
+  <meta name="description" content="Portfolio of DAVID OBALANA FAGADE : Offensive Security Engineer, Systems Security Specialist, Security Researcher, and Full Stack Developer.">
+
+  <!-- Link preview tags (WhatsApp, Facebook, LinkedIn use Open Graph; Twitter/X uses these plus its own twitter: tags).
+       IMPORTANT: og:url and og:image must be ABSOLUTE URLs once this site is deployed — replace
+       "https://YOUR-USERNAME.github.io/YOUR-REPO" below with your real GitHub Pages (or custom) domain,
+       or previews will fail to load the image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DAVID OBALANA FAGADE">
+  <meta property="og:title" content="DAVID OBALANA FAGADE : Offensive Security Engineer">
+  <meta property="og:description" content="Offensive Security Engineer, Systems Security Specialist, Security Researcher, and Full Stack Developer — penetration testing, secure infrastructure, and security automation.">
+  <meta property="og:url" content="https://github.com/Adewest0/David-Fagade-Portfolio">
+  <meta property="og:image" content="https://github.com/Adewest0/David-Fagade-Portfolio/assets/profile-photo.jpg">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="722">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DAVID OBALANA FAGADE : Offensive Security Engineer">
+  <meta name="twitter:description" content="Offensive Security Engineer, Systems Security Specialist, Security Researcher, and Full Stack Developer.">
+  <meta name="twitter:image" content="https://github.com/Adewest0/David-Fagade-Portfolio/assets/profile-photo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- background texture layer -->
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-bracket">[</span>DAVID OBALANA FAGADE<span class="logo-bracket">]</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#about" class="nav-link"><span class="nav-hex">.</span>About</a>
+        <a href="#expertise" class="nav-link"><span class="nav-hex">.</span>Expertise</a>
+        <a href="#projects" class="nav-link"><span class="nav-hex">.</span>Projects</a>
+        <a href="#skills" class="nav-link"><span class="nav-hex">.</span>Stack</a>
+        <a href="#contact" class="nav-link"><span class="nav-hex">.</span>Contact</a>
+      </nav>
+
+      <div class="status-pill" role="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-text">STATUS: OPERATIONAL</span>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+
+        <div class="terminal-window" aria-hidden="false">
+          <div class="terminal-titlebar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-path">~/offsec/engagements</span>
+          </div>
+          <div class="terminal-body">
+            <p class="terminal-line prompt-line">
+              <span class="prompt-user">david@root</span><span class="prompt-colon">:</span><span class="prompt-path">~$</span>
+              <span id="typedCommand" class="typed-command"></span><span class="cursor" aria-hidden="true">▋</span>
+            </p>
+            <p class="terminal-line output-line" id="typedOutput1" hidden>&gt; role: offensive_security_engineer, focus: exploit_research</p>
+            <p class="terminal-line output-line" id="typedOutput2" hidden>&gt; methodology: think like an attacker, defend like an engineer</p>
+          </div>
+        </div>
+
+        <p class="hero-kicker">Securing Systems · Breaking Assumptions · Building Resilience</p>
+
+        <h1 class="hero-title">
+          I find the way in,
+          <span class="accent-text">before an attacker does.</span>
+        </h1>
+        <br>
+
+        <p class="hero-subtitle">
+          I'm <strong>DAVID OBALANA FAGADE</strong>, an Offensive Security
+          Engineer, Systems Security Specialist and Full Stack Developer. I build, assess, and secure applications, networks, operating systems, and enterprise environments by identifying vulnerabilities, validating security controls through authorized testing, and implementing effective remediation strategies. My approach combines offensive security expertise with defensive thinking to strengthen the systems I assess
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            View Portfolio
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://linkedin.com/in/davidfagade" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.11 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.83v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.06 0 4.81 2.67 4.81 6.14V23h-4v-6.85c0-1.63-.03-3.73-2.27-3.73-2.28 0-2.63 1.78-2.63 3.62V23h-4V8z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/adewest0" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5S1 5.65 1 12"/></svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-index">About</span>
+          <h2 class="section-title"></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-intro reveal">
+            <div class="photo-frame photo-frame--round">
+              <img src="assets/profile-photo.jpg" alt="Fagade David Obalana" class="photo-frame-img">
+            </div>
+
+            <div class="about-copy">
+              <p>
+                I specialize in assessing, exploiting, and helping remediate
+                weaknesses across networks, web applications, operating
+                systems, and enterprise environments. My work sits at the
+                intersection of offensive security, operating system
+                internals, secure infrastructure, and security automation
+                built on a foundation in software engineering and systems
+                security.
+              </p>
+              <p>
+                Security is more than discovering vulnerabilities. It's
+                understanding how complex systems fail, why they fail, and
+                engineering solutions that prevent those failures from
+                happening again. Every assessment I run focuses on realistic
+                attack paths, measurable risk, and remediation that's
+                actually practical to implement.
+              </p>
+              <p>
+                Outside client and lab work, I mentor aspiring cybersecurity
+                professionals and contribute to security communities. I
+                believe this field grows stronger through collaboration,
+                continuous learning, and sharing what actually works.
+              </p>
+            </div>
+          </div>
+
+          <dl class="about-facts reveal">
+            <div class="fact-row">
+              <dt>focus</dt>
+              <dd>Offensive Security · Systems Security · Exploit Research</dd>
+            </div>
+            <div class="fact-row">
+              <dt>specialization</dt>
+              <dd>Web App · Active Directory · Linux &amp; Windows Security</dd>
+            </div>
+            <div class="fact-row">
+              <dt>languages</dt>
+              <dd>Python · JavaScript · Django · Bash</dd>
+            </div>
+            <div class="fact-row">
+              <dt>based</dt>
+              <dd>Lagos State, Nigeria</dd>
+            </div>
+            <div class="fact-row">
+              <dt>status</dt>
+              <dd><span class="status-dot status-dot-inline" aria-hidden="true"></span>Open to security engagements</dd>
+            </div>
+          </dl>
+        </div>
+
+        <blockquote class="pull-quote reveal">
+          <span class="pull-quote-mark" aria-hidden="true">&ldquo;</span>
+          How would an attacker think - and how can we stop them before
+          they succeed?
+          <span class="pull-quote-mark" aria-hidden="true">&ldquo;</span>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ EXPERTISE ============ -->
+    <section class="section section-alt" id="expertise">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-index">Expertise</span>
+          <h2 class="section-title"></h2>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">offensive security</span>
+            </div>
+            <h3 class="project-title">Offensive Security</h3>
+            <ul class="card-list">
+              <li>Penetration testing &amp; internal / external assessments</li>
+              <li>Web application security testing</li>
+              <li>Active Directory security</li>
+              <li>Privilege escalation techniques</li>
+              <li>Threat emulation &amp; red team methodologies</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">systems security</span>
+            </div>
+            <h3 class="project-title">Systems Security</h3>
+            <ul class="card-list">
+              <li>Windows &amp; Linux hardening</li>
+              <li>Operating system internals</li>
+              <li>Secure configuration management</li>
+              <li>Identity &amp; access management</li>
+              <li>Log analysis &amp; incident investigation</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">secure engineering</span>
+            </div>
+            <h3 class="project-title">Secure Software Engineering</h3>
+            <ul class="card-list">
+              <li>Python &amp; Django</li>
+              <li>REST API security</li>
+              <li>Secure coding practices</li>
+              <li>Role-based access control (RBAC)</li>
+              <li>Security automation</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">infrastructure</span>
+            </div>
+            <h3 class="project-title">Infrastructure &amp; Cloud</h3>
+            <ul class="card-list">
+              <li>Ubuntu Server &amp; Windows Server</li>
+              <li>Kali Linux</li>
+              <li>Nginx &amp; Apache</li>
+              <li>AWS EC2</li>
+              <li>Docker <em>(learning)</em></li>
+            </ul>
+          </article>
+
+        </div>
+
+        <div class="tag-strip reveal">
+          <span class="tag-strip-label">currently exploring</span>
+          <ul class="tag-strip-list">
+            <li>Red Team Operations</li>
+            <li>Exploit Development</li>
+            <li>Windows Internals</li>
+            <li>Detection Engineering</li>
+            <li>Reverse Engineering</li>
+            <li>Threat Hunting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-index">Projects</span>
+          <h2 class="section-title"></h2>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">secure web platform</span>
+              <a href="https://github.com/YOUR-HANDLE/secure-portfolio-platform" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Repository for Secure Portfolio Platform">
+                <svg viewBox="0 0 24 24" class="link-icon" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+              </a>
+            </div>
+            <h3 class="project-title">Secure Portfolio Platform</h3>
+            <p class="project-desc">
+              A mini-full stack portfolio platform designed and built with NodeJS,and
+              PostgreSQL, that handles and links the display of my projects and things thai i have worked on as a blog engine - architected with
+              a secure comment section to get feedback from critics and users.
+            </p>
+            <ul class="project-stack">
+              <li>NodeJS</li>
+              <li>HTML &amp; CSS</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">red team lab</span>
+              <a href="https://github.com/YOUR-HANDLE/offensive-security-lab" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Repository for Offensive Security Laboratory">
+                <svg viewBox="0 0 24 24" class="link-icon" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+              </a>
+            </div>
+            <h3 class="project-title">Offensive Security Laboratory</h3>
+            <p class="project-desc">
+              A personal penetration testing lab built and maintained for
+              researching Active Directory attacks, Linux and Windows
+              privilege escalation, web exploitation, network enumeration,
+              post-exploitation, and the defensive detection techniques
+              that catch each of them.
+            </p>
+            <ul class="project-stack">
+              <li>Active Directory</li>
+              <li>Linux / Windows</li>
+              <li>VMware</li>
+              <li>Metasploitable 2</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <span class="project-tag">research</span>
+              <a href="https://github.com/YOUR-HANDLE/security-research-notes" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Repository for Security Research notes">
+                <svg viewBox="0 0 24 24" class="link-icon" aria-hidden="true"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+              </a>
+            </div>
+            <h3 class="project-title">Security Research</h3>
+            <p class="project-desc">
+              Ongoing research into CVEs and zero-day trends, MITRE ATT&amp;CK
+              techniques, OWASP Top 10 issues, Active Directory attack
+              paths, and Windows/Linux internals — the reading and
+              lab-testing that keeps the offensive work current.
+            </p>
+            <ul class="project-stack">
+              <li>CVE Analysis</li>
+              <li>MITRE ATT&amp;CK</li>
+              <li>OWASP Top 10</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS / STACK ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-index">Stack</span>
+          <h2 class="section-title"></h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Programming</h3>
+            <ul class="skill-list">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>SQL</li>
+              <li>Bash</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Security Tooling</h3>
+            <ul class="project-stack skill-tooling">
+              <li>Burp Suite</li>
+              <li>Nmap</li>
+              <li>Metasploit</li>
+              <li>Wireshark</li>
+              <li>Gobuster</li>
+              <li>FFUF</li>
+              <li>Hydra</li>
+              <li>Netcat</li>
+              <li>John the Ripper</li>
+              <li>Hashcat</li>
+              <li>BloodHound</li>
+              <li>Impacket</li>
+              <li>CrackMapExec</li>
+              <li>Evil-WinRM</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Operating Systems</h3>
+            <ul class="skill-list">
+              <li>Kali Linux</li>
+              <li>Ubuntu</li>
+              <li>Debian</li>
+              <li>Windows</li>
+              <li>Windows Server</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Development &amp; Data</h3>
+            <ul class="skill-list">
+              <li>Django</li>
+              <li>PostgreSQL · MySQL · SQLite</li>
+              <li>Git &amp; GitHub</li>
+              <li>HTML5 &amp; CSS3</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tag-strip reveal">
+          <span class="tag-strip-label">certifications</span>
+          <ul class="tag-strip-list">
+            <li>Cisco Networking Basics</li>
+            <li>Cisco Introduction to Cybersecurity</li>
+            <li>Git &amp; GitHub Bootcamp</li>
+            <li>Git &amp; GitHub Bootcamp</li>
+            <li>Git &amp; GitHub Bootcamp</li>
+          </ul>
+        </div>
+        <p class="tag-strip-note reveal">
+          Currently expanding expertise through advanced hands-on training
+          in offensive security, system exploitation, and secure
+          infrastructure.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-index">Contact</span>
+          <h2 class="section-title"></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <div class="photo-frame photo-frame--avatar">
+              <img src="assets/profile-avatar.jpg" alt="Fagade David Obalana — digital avatar" class="photo-frame-img">
+            </div>
+
+            <h3 class="contact-heading">Let's build secure systems.</h3>
+            <p>
+              I'm always interested in opportunities involving offensive
+              security, penetration testing, systems security engineering,
+              and research. Whether it's assessing an enterprise
+              environment, securing an application, or working through a
+              hard security problem - reach out directly, or use the form.
+            </p>
+            <a href="mailto:your.email@example.com" class="contact-email">davidfagade01@gmail.com</a>
+
+            <div class="hero-social contact-social">
+              <a href="https://linkedin.com/in/YOUR-HANDLE" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.11 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.83v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.06 0 4.81 2.67 4.81 6.14V23h-4v-6.85c0-1.63-.03-3.73-2.27-3.73-2.28 0-2.63 1.78-2.63 3.62V23h-4V8z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/YOUR-HANDLE" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" class="social-icon" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.42.36.78 1.07.78 2.16v3.2c0 .3.21.66.79.55C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5S1 5.65 1 12"/></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-field form-honeypot" aria-hidden="true">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              Send message
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> DAVID OBALANA FAGADE.</span>
+      <a href="#top" class="footer-top">back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
